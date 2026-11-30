@@ -1,37 +1,52 @@
 return {
-  "leath-dub/snipe.nvim",
+  "tjgao/quickbuf.nvim",
   keys = {
-    { "<leader>b", function() require("snipe").open_buffer_menu() end, desc = "Buffer: List" }
+    { "<leader>b", "<cmd>QuickBuf<CR>", desc = "Buffer: List" }
   },
-  opts = {
-    ui = {
-      ---@type "topleft"|"bottomleft"|"topright"|"bottomright"|"center"|"cursor"
-      position = "center",
-      open_win_override = {
-        title = " Snipe ",
-        ---@type "rounded" | "single"
-        border = "rounded",
+  config = function()
+    require("quickbuf").setup({
+      include_special = false,
+      auto_jump_single = false,
+      isolate_keymaps = true,
+      fuzzy_key = "/",
+      fuzzy_backend = "auto",
+      fuzzy_open = nil,
+      alternate_key = "<Tab>",
+      alternate_key_display = "",
+      alternate_without_label = true,
+      label_before_name = true,
+      picker = {
+        move_up_key = "k",
+        move_down_key = "j",
+        select_key = "<CR>",
+        toggle_pin_key = "T",
       },
-      ---@type boolean
-      preselect_current = true,
-    },
-    hints = {
-      -- Charaters to use for hints (make sure they don't collide with the navigation keymaps)
-      ---@type string
-      dictionary = "uiopasdfewl", -- sadflewcmpghio
-    },
-    navigate = {
-      next_page = "J",
-      prev_page = "K",
-      -- Select item under the cursor
-      under_cursor = "<CR>",
-      ---@type string|string[]
-      cancel_snipe = { "q", "<Esc>", "x" },
-      close_buffer = "D",
-      open_vsplit = "V",
-      open_split = "H",
-    },
-    ---@type "default"|"last"
-    sort = "default",
-  }
+      show_icons = true,
+      pin_display = "P",
+      persistence = {
+        enabled = false,
+        debounce_ms = 1000,
+      },
+      highlights = {
+        label = { fg = "#ff8800", bold = true },
+        pinned = { link = "DiagnosticOk", bold = true },
+        flags = { link = "Comment" },
+        alternate = { fg = "#ff8800", bold = true },
+        filename = { link = "Normal" },
+        path = { link = "Comment" },
+        muted = { link = "Comment" },
+        cursorline = { link = "Visual" },
+        footer_svt = { link = "DiagnosticWarn" },
+      },
+      window = {
+        border = "rounded",
+        width = nil,
+        height = nil,
+        max_width = 80,
+        min_width = 36,
+        padding = 2,
+        vertical_padding = 1,
+      },
+    })
+  end
 }
