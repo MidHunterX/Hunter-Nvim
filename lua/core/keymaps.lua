@@ -51,30 +51,30 @@ vim.keymap.set("n", "<leader>rr", "*N", { desc = "Regex highlight" })
 vim.keymap.set("v", "<leader>rr", "y/<C-r>0<CR>N", { desc = "Regex highlight" })
 
 ----------------------------------------------------- Super Yank [ <leader> y ]
-vim.keymap.set("n", "<leader>yy", "<Cmd>%yank<CR>", { desc = "Buffer: Yank content" })
+vim.keymap.set("n", "<leader>yy", "<Cmd>%yank<CR>", { desc = "Yank: Buffer" })
 
 -- Yank filepath with context
 vim.keymap.set("n", "<leader>yc", function() custard.YankFileContext("relative", "n") end,
-  { desc = "Buffer: Yank relative file context" })
+  { desc = "Yank: Context (relative)" })
 vim.keymap.set("v", "<leader>yc", function() custard.YankFileContext("relative", "v") end,
-  { desc = "Buffer: Yank relative file context" })
+  { desc = "Yank: Context (relative)" })
 
 vim.keymap.set("n", "<leader>yC", function() custard.YankFileContext("absolute", "n") end,
-  { desc = "Buffer: Yank absolute file context" })
+  { desc = "Yank: Context (absolute)" })
 vim.keymap.set("v", "<leader>yC", function() custard.YankFileContext("absolute", "v") end,
-  { desc = "Buffer: Yank absolute file context" })
+  { desc = "Yank: Context (absolute)" })
 
 -- Yank relative file path
 vim.keymap.set("n", "<leader>yf", function() custard.YankFilepath("relative", "n") end,
-  { desc = "Buffer: Yank relative file path" })
+  { desc = "Yank: Filepath (relative)" })
 vim.keymap.set("v", "<leader>yf", function() custard.YankFilepath("relative", "v") end,
-  { desc = "Buffer: Yank relative file path with line range" })
+  { desc = "Yank: Filepath (relative)" })
 
 -- Yank absolute file path
 vim.keymap.set("n", "<leader>yF", function() custard.YankFilepath("absolute", "n") end,
-  { desc = "Buffer: Yank absolute file path" })
+  { desc = "Yank: Filepath (absolute)" })
 vim.keymap.set("v", "<leader>yF", function() custard.YankFilepath("absolute", "v") end,
-  { desc = "Buffer: Yank absolute file path with line range" })
+  { desc = "Yank: Filepath (absolute)" })
 
 -------------------------------------------------- Spell Toggle [ <leader> us ]
 vim.keymap.set("n", "<leader>us", function()

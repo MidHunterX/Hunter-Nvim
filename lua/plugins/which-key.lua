@@ -14,6 +14,7 @@ return {
 
     icons = {
       rules = {
+        { pattern = "yank", icon = "󰆏", color = "yellow" },
         { pattern = "wtf", icon = "󰚩", color = "red" },
         { plugin = "treesj", icon = "󰃻 ", color = "blue" },
         { pattern = "fold", icon = "", color = "yellow" },
