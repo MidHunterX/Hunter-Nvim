@@ -62,11 +62,13 @@ return {
           "--max-attribute-length", "120",
         },
       },
+      --[[
       prettier = {
         prepend_args = {
           "--print-width", "120",
         },
       },
+      ]]
     },
   },
   init = function()
