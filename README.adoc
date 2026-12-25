@@ -406,7 +406,9 @@ Mark multiple patterns with `<leader>m` and navigate with `n` as usual. Use `<le
 .`ℹ️ Other DX Related Features`
 [%collapsible]
 ====
+* `alt_comment.lua`: Improves default `gcc` with line-comments, block-comments, customizable cursor position behavior, Multi-variant comment string detection etc.
 * `alt_fold.lua`: Improves the visuals of inbuilt fold `za`, `zc` to represent the actual structure of the code. eg: `if a then ... elseif b then ... else ... end`
+* `alt_matchparen.lua`: Improves and fixes many issues of neovim's inbuilt matchparen plugin.
 * `comment_todo.lua`: *TODO comment* highlighting. You can search for all TODOs with `<leader>st` - powered by `snacks.lua`.
 * `flash.lua`: *Leap* to any text with `s` (Search) and select any Treesitter node with `S` (Select TS). These are also available as an adverb in vim motion grammar using `r` (Remotely) and `R` (Remotely TS) instead (e.g. yr<search_text>iw).
 * `formatter.lua`: *Format* code with `<leader>fm`. Formatters can be installed with `:Mason`
